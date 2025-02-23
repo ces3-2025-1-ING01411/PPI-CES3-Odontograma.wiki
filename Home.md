@@ -27,6 +27,12 @@ Desarrollar un aplicativo web para la gestión de historiales clínicos del odon
 * Generar historias clínicas vigentes con información completa de los odontogramas facilitando un registro completo del historial de salud bucal de los pacientes, mejorando la calidad de la atención y la planificación de tratamientos futuros.
 
 ## Alcance
-El proyecto "OdontoApp" surge con el propósito central de mejorar la administración de Odontogramas en la Odontología Thomas Domínguez, a través de un aplicativo web.
+El proyecto "OdontoApp" surge con el propósito central de mejorar la administración de Odontogramas en la Odontología Thomas Domínguez, a través de un aplicativo web. Se definió como prioridad el desarrollo del Módulo de Historial Clínico, que incluirá:
+
+* Historiales clínicos electrónicos, con odontogramas para visualizar gráficamente el estado dental de los pacientes, organizados en diagnóstico, tratamiento y evolución.
+* Registro de transcripciones y remisiones.
+
+Limitaciones del Proyecto
+Para garantizar un enfoque en la gestión odontológica, el software no incluirá integración con sistemas externos no esenciales. Estas restricciones aseguran que OdontoApp se concentre en mejorar los procesos críticos del consultorio, evitando funcionalidades secundarias.
 
 
