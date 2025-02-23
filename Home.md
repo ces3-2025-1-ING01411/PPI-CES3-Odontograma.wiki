@@ -1,7 +1,15 @@
 # Odontogramas
 
 ## Problematica
+El Consultorio Odontológico Thomas Domínguez, ubicado en el centro comercial “La Capilla Plaza” (La Ceja), ofrece servicios como limpieza dental, blanqueamiento de sonrisa y emergencias bucales, entre otros. Con más de 7 años de experiencia y 1,500 pacientes atendidos, se ha consolidado como un referente en el cuidado dental.
 
+Sin embargo, enfrenta desafíos operativos debido a las limitaciones de los sistemas informáticos utilizados en su gestión diaria, afectando la creación de historiales clínicos y el cumplimiento normativo en su manejo. Actualmente, el sistema permite modificaciones no autorizadas en los expedientes, lo que contraviene el artículo 18 de la Resolución 1995 de 1999, el cual establece que:
+
+"Los programas automatizados que se diseñen y utilicen para el manejo de las Historias Clínicas, así como sus equipos y soportes documentales, deben estar provistos de mecanismos de seguridad, que imposibiliten la incorporación de modificaciones a la Historia Clínica una vez se registren y guarden los datos." (Resolución 1995, 1999, pág. 6).
+
+Además, el módulo de odontogramas ha demostrado ser ineficaz para el adecuado seguimiento de tratamientos y evoluciones, evidenciando una incompatibilidad con las necesidades específicas del consultorio.
+
+Dado lo anterior, es necesario mejorar estos procesos con un sistema informático adaptado a las exigencias del consultorio. En respuesta, surge OdontoApp, una aplicación web diseñada para optimizar la gestión de historiales clínicos y odontogramas, garantizando seguridad, eficiencia y cumplimiento normativo.
 
 ## Objetivo general
 Desarrollar un aplicativo web para la gestión de historiales clínicos del odontograma del consultorio “Odontología Thomas Domínguez”, mediante el uso de tecnologías Backend y Frontend.
