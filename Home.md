@@ -4,7 +4,7 @@
 
 
 ## Objetivo general
-Desarrollar un aplicativo web para la gestión de citas, materiales e historiales clínicos del
+Desarrollar un aplicativo web para la gestión de historiales clínicos del
 consultorio “Odontología Thomas Domínguez”, mediante el uso de tecnologías Backend y
 Frontend.
 
