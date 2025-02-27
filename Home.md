@@ -34,25 +34,25 @@ Para garantizar un enfoque en la gestión odontológica, el software no incluir�
 
 ## Imagenes
 
-# Odontograma inicial
+### Odontograma inicial
 ![image](https://github.com/user-attachments/assets/fe92bfe4-22ce-4b12-a849-3544ca7bec5a)
 
-# Diagnosticos
+### Diagnosticos
 ![image](https://github.com/user-attachments/assets/3c5bd445-7fa6-4227-875e-1e8a5cd9b6bc)
 
-# Diagnostico sobre odontograma
+### Diagnostico sobre odontograma
 ![image](https://github.com/user-attachments/assets/6008a2aa-aeb8-496d-98df-d0f782c187b6)
 
-# Tratamiento sobre odontograma
+### Tratamiento sobre odontograma
 ![image](https://github.com/user-attachments/assets/5180ead2-1536-4bfa-aa2e-621492a0f2e0)
 
-# Crear evolución
+### Crear evolución
 ![image](https://github.com/user-attachments/assets/7d371cbc-0880-4718-886c-6a7e8de0ae59)
 ![image](https://github.com/user-attachments/assets/582838df-65c6-481c-9fc2-233d1f69347a)
 
-# Odontograma evolución
+### Odontograma evolución
 ![image](https://github.com/user-attachments/assets/f4e72513-990a-40aa-b20a-2910c3a2b1f9)
 ![image](https://github.com/user-attachments/assets/603f8b48-722d-44a0-8e28-757d124cb7e9)
 
-# Modificación de diagnostico en región evolucionada
+### Modificación de diagnostico en región evolucionada
 ![image](https://github.com/user-attachments/assets/3b686d1a-8299-4c6b-a563-20d5d4484689)
