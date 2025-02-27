@@ -50,6 +50,9 @@ Para garantizar un enfoque en la gesti처n odontol처gica, el software no incluir�
 ![image](https://github.com/user-attachments/assets/7d371cbc-0880-4718-886c-6a7e8de0ae59)
 ![image](https://github.com/user-attachments/assets/582838df-65c6-481c-9fc2-233d1f69347a)
 
+# Odontograma evoluci처n
+![image](https://github.com/user-attachments/assets/f4e72513-990a-40aa-b20a-2910c3a2b1f9)
+![image](https://github.com/user-attachments/assets/603f8b48-722d-44a0-8e28-757d124cb7e9)
 
-
-
+# Modificaci처n de diagnostico en regi처n evolucionada
+![image](https://github.com/user-attachments/assets/3b686d1a-8299-4c6b-a563-20d5d4484689)
