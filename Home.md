@@ -1,4 +1,4 @@
-# Odontogramas
+# OdontoApp
 
 ## Problematica
 El Consultorio Odontológico Thomas Domínguez, ubicado en el centro comercial “La Capilla Plaza” (La Ceja), ofrece servicios como limpieza dental, blanqueamiento de sonrisa y emergencias bucales, entre otros. Con más de 7 años de experiencia y 1,500 pacientes atendidos, se ha consolidado como un referente en el cuidado dental.
